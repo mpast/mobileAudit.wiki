@@ -4,15 +4,15 @@ This tool focus in three main parts: Static Analysis, Malware Analysis and Best 
 
 It will perform a full decompilation of the APK and extract all the possible information of it.
 
-![Scan](https://miro.medium.com/max/434/1*p-s2Z9wKQ0D9Y3YxxbZeZQ.png)
+![Scan](https://miro.medium.com/max/1400/0*Tq-RqLxGGJ4Sl6UF.png)
 
 It reports the different vulnerabilities and findings in the source code grouped by different categories.
 
-![Findings](https://miro.medium.com/max/240/1*ovxMLMhMuBooXlvRYQzsLQ.png)
+![Findings](https://miro.medium.com/max/1400/1*zq9pnLsyL4KqGs2GYZ1CMg.png)
 
 Also, it has full support on finding triage (change status and criticality)
 
-![Triage](https://miro.medium.com/max/286/1*aLUxe6hC282yzSXTzqAg_A.png)
+![Triage](https://miro.medium.com/max/1400/1*T_8dQXG80PBfpIIqaWgQaA.png)
 
 ## Malware Analysis
 
@@ -24,7 +24,7 @@ It finds dangerous permissions and suspicious code.
 
 Tells the developers in which parts of the code they are coding securely and where they are not.
 
-![Best Practices](https://miro.medium.com/max/434/1*z-FObW3iocnU654u9fZR9w.png)
+![Best Practices](https://miro.medium.com/max/1400/1*0Xgb-J8g2QUaKPSQzvrzlw.png)
 
 ## Tool integrations
 

@@ -1,3 +1,5 @@
+Mobile Audit tries to find vulnerabilities in the first steps of the development lifecycle, so it focuses alone in static analysis and it does not require the applications to have a runtime environment.
+
 This tool focus in three main parts: Static Analysis, Malware Analysis and Best Practices of Secure Android Coding.
 
 ## Static Analysis (SAST)
